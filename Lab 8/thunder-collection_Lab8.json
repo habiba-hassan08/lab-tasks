@@ -1,0 +1,499 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "CSE343 Lab 8 - Mini Twitter",
+  "dateExported": "2026-11-24T10:00:00.000Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "55038177-56ee-4689-873a-462eeada0c74",
+      "name": "1 - Users",
+      "containerId": "",
+      "created": "2026-11-24T10:00:00.000Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "19f93ba4-3c22-41e9-b84b-76d85bc9fd83",
+      "name": "2 - Posts",
+      "containerId": "",
+      "created": "2026-11-24T10:00:00.000Z",
+      "sortNum": 20000
+    },
+    {
+      "_id": "53006343-2b89-4668-9c7c-e118c204dba5",
+      "name": "3 - Follows",
+      "containerId": "",
+      "created": "2026-11-24T10:00:00.000Z",
+      "sortNum": 30000
+    },
+    {
+      "_id": "81770474-a4a4-471a-b3ce-27de20f0face",
+      "name": "4 - Likes",
+      "containerId": "",
+      "created": "2026-11-24T10:00:00.000Z",
+      "sortNum": 40000
+    },
+    {
+      "_id": "5be71163-f4f7-4bd6-9c94-be028952a10d",
+      "name": "5 - Comments",
+      "containerId": "",
+      "created": "2026-11-24T10:00:00.000Z",
+      "sortNum": 50000
+    },
+    {
+      "_id": "517c1b34-9078-4a45-b9d6-f423c5825a67",
+      "name": "6 - Errors & Cleanup",
+      "containerId": "",
+      "created": "2026-11-24T10:00:00.000Z",
+      "sortNum": 60000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "8762592e-9a2d-49a2-a2c2-d27f73950ac7",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "55038177-56ee-4689-873a-462eeada0c74",
+      "name": "Create user Ali",
+      "url": "http://localhost:3000/users",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"username\": \"ali\",\n  \"name\": \"Ali Hassan\",\n  \"bio\": \"Hello!\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "5e7784fa-6885-4fbb-9b6d-406236550bf3",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "55038177-56ee-4689-873a-462eeada0c74",
+      "name": "Create user Sara",
+      "url": "http://localhost:3000/users",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"username\": \"sara\",\n  \"name\": \"Sara Ahmed\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "dd8ffabf-f21e-42d1-b806-ed047257963d",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "55038177-56ee-4689-873a-462eeada0c74",
+      "name": "Get all users",
+      "url": "http://localhost:3000/users",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "76105379-d838-470e-8161-e72c423d884e",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "55038177-56ee-4689-873a-462eeada0c74",
+      "name": "Get user 1",
+      "url": "http://localhost:3000/users/1",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "30cfe903-49ed-4d54-a598-5f7d508b1e9e",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "55038177-56ee-4689-873a-462eeada0c74",
+      "name": "Update user 1",
+      "url": "http://localhost:3000/users/1",
+      "method": "PUT",
+      "sortNum": 50000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"bio\": \"Updated bio\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "55bf55b0-2c8d-4880-8286-8a15aebd4eae",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "19f93ba4-3c22-41e9-b84b-76d85bc9fd83",
+      "name": "Create post (user 2)",
+      "url": "http://localhost:3000/posts",
+      "method": "POST",
+      "sortNum": 60000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"userId\": 2,\n  \"title\": \"First post\",\n  \"content\": \"Hello mini-twitter!\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "33a01d27-d27d-49fd-b486-9ad4ee7610ab",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "19f93ba4-3c22-41e9-b84b-76d85bc9fd83",
+      "name": "Get all posts",
+      "url": "http://localhost:3000/posts",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "91bd615f-b836-4497-99c3-4cde6ec60acd",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "19f93ba4-3c22-41e9-b84b-76d85bc9fd83",
+      "name": "Get post 1",
+      "url": "http://localhost:3000/posts/1",
+      "method": "GET",
+      "sortNum": 90000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "ccb80b97-5848-49bc-9b3a-87901564ce51",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "19f93ba4-3c22-41e9-b84b-76d85bc9fd83",
+      "name": "Update post 1",
+      "url": "http://localhost:3000/posts/1",
+      "method": "PUT",
+      "sortNum": 100000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"content\": \"Edited content\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "5ba6e692-064d-4fba-b41c-305ec831ebb8",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "19f93ba4-3c22-41e9-b84b-76d85bc9fd83",
+      "name": "Get posts of user 2",
+      "url": "http://localhost:3000/users/2/posts",
+      "method": "GET",
+      "sortNum": 110000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "cf270b02-9add-4ecf-82b9-ede2841530b7",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "53006343-2b89-4668-9c7c-e118c204dba5",
+      "name": "User 1 follows user 2",
+      "url": "http://localhost:3000/users/2/follow",
+      "method": "POST",
+      "sortNum": 120000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"followerId\": 1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "130b3e3a-5ae7-4fac-8c13-ce0c8cc3980c",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "53006343-2b89-4668-9c7c-e118c204dba5",
+      "name": "Followers of user 2",
+      "url": "http://localhost:3000/users/2/followers",
+      "method": "GET",
+      "sortNum": 130000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "6c42c248-2bd0-4af6-bee6-fd087628a055",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "53006343-2b89-4668-9c7c-e118c204dba5",
+      "name": "Following of user 1",
+      "url": "http://localhost:3000/users/1/following",
+      "method": "GET",
+      "sortNum": 140000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "a6c40ee6-0851-4867-baca-05c42528fc1b",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "81770474-a4a4-471a-b3ce-27de20f0face",
+      "name": "User 1 likes post 1",
+      "url": "http://localhost:3000/posts/1/likes",
+      "method": "POST",
+      "sortNum": 160000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"userId\": 1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "d3180e5e-ea1e-48e8-9f29-8cb3861493a9",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "81770474-a4a4-471a-b3ce-27de20f0face",
+      "name": "Get likes of post 1",
+      "url": "http://localhost:3000/posts/1/likes",
+      "method": "GET",
+      "sortNum": 170000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "6915992e-65a2-4171-91d0-71cc314a3c12",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "81770474-a4a4-471a-b3ce-27de20f0face",
+      "name": "User 1 unlikes post 1",
+      "url": "http://localhost:3000/posts/1/likes",
+      "method": "DELETE",
+      "sortNum": 180000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"userId\": 1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "fce0f1fe-3328-4feb-a41b-2243a30c0725",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "5be71163-f4f7-4bd6-9c94-be028952a10d",
+      "name": "Comment on post 1",
+      "url": "http://localhost:3000/posts/1/comments",
+      "method": "POST",
+      "sortNum": 190000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"userId\": 1,\n  \"content\": \"Nice post!\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "d7299c65-5d97-4cbe-a6a5-01b00641c7c3",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "5be71163-f4f7-4bd6-9c94-be028952a10d",
+      "name": "Get comments of post 1",
+      "url": "http://localhost:3000/posts/1/comments",
+      "method": "GET",
+      "sortNum": 200000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "5fc037b5-5d86-42f2-8278-7862401c3e0b",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "5be71163-f4f7-4bd6-9c94-be028952a10d",
+      "name": "Delete comment 1",
+      "url": "http://localhost:3000/posts/1/comments/1",
+      "method": "DELETE",
+      "sortNum": 220000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "39b12474-490d-49a8-ad91-31aca6c3ab7e",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "517c1b34-9078-4a45-b9d6-f423c5825a67",
+      "name": "Error: post missing title (400)",
+      "url": "http://localhost:3000/posts",
+      "method": "POST",
+      "sortNum": 230000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"content\": \"no title\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "e4b9d08a-cf29-409e-a095-05f70cf0802c",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "517c1b34-9078-4a45-b9d6-f423c5825a67",
+      "name": "Error: unknown post (404)",
+      "url": "http://localhost:3000/posts/999",
+      "method": "GET",
+      "sortNum": 240000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "3011c0f3-471e-47aa-a74a-c2e53b770843",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "517c1b34-9078-4a45-b9d6-f423c5825a67",
+      "name": "User 1 unfollows user 2",
+      "url": "http://localhost:3000/users/2/follow",
+      "method": "DELETE",
+      "sortNum": 250000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"followerId\": 1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "a8eaec71-ca7e-43ee-8869-0df2f010738d",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "517c1b34-9078-4a45-b9d6-f423c5825a67",
+      "name": "Delete post 1",
+      "url": "http://localhost:3000/posts/1",
+      "method": "DELETE",
+      "sortNum": 260000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "6428c7a4-4f86-463b-9958-031b0aa27003",
+      "colId": "9e2b7b8a-97ea-44b7-8acf-1105db5ac99f",
+      "containerId": "517c1b34-9078-4a45-b9d6-f423c5825a67",
+      "name": "Delete user 2",
+      "url": "http://localhost:3000/users/2",
+      "method": "DELETE",
+      "sortNum": 270000,
+      "created": "2026-11-24T10:00:00.000Z",
+      "modified": "2026-11-24T10:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    }
+  ],
+  "ref": "733db098-8"
+}
